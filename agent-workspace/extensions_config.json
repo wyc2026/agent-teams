@@ -1,0 +1,17 @@
+{
+  "mcpServers": {},
+  "skills": {
+    "clife-hardware-onboarding": {
+      "enabled": true
+    },
+    "data-analysis": {
+      "enabled": false
+    },
+    "demo-skill": {
+      "enabled": false
+    },
+    "Protocol Verifier": {
+      "enabled": true
+    }
+  }
+}

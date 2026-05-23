@@ -1,0 +1,44 @@
+# cc-connect configuration
+# Python port - https://github.com/chenhg5/cc-connect
+
+[log]
+level = "info"
+
+# Global data directory for session storage
+# data_dir = "~/.cc-connect"
+
+# ── Project 1: My Project ────────────────────────────────────────────────────
+[[projects]]
+name = "my-project"
+language = "en"  # "en", "zh", "zh-TW", "ja", "es", or "auto"
+
+[projects.agent]
+type = "claudecode"  # "claudecode" or "codex"
+
+[projects.agent.options]
+work_dir = "/path/to/your/project"
+mode = "default"
+# model = "claude-sonnet-4-20250514"
+
+# Enable one or more platforms:
+[[projects.platforms]]
+type = "feishu"
+
+[projects.platforms.options]
+app_id = "your-feishu-app-id"
+app_secret = "your-feishu-app-secret"
+
+# ── Project 2: Another Project (Telegram) ───────────────────────────────────
+# [[projects]]
+# name = "telegram-project"
+#
+# [projects.agent]
+# type = "claudecode"
+#
+# [projects.agent.options]
+# work_dir = "/path/to/another/project"
+#
+# [[projects.platforms]]
+# type = "telegram"
+# [projects.platforms.options]
+# bot_token = "123456:ABC-DEF1234ghIkl-zyx57W2v1u123ew11"

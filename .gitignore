@@ -1,0 +1,61 @@
+# GitHub 上克隆的第三方项目仓库（非本项目代码）
+github/
+
+# 文档目录（项目文档另行管理）
+docs/
+
+# 第三方项目代码
+crewAI/
+deerflow/
+
+# Playwright MCP 测试缓存
+.playwright-mcp/
+
+# 头脑风暴缓存
+.superpowers/
+
+# 凭据/隐私文件
+.env
+.env.*
+config.yaml
+config.toml
+
+# 本地 Claude 设置（含隐私信息）
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+
+# 日志
+*.log
+
+# 数据库
+*.db
+*.sqlite
+
+# macOS
+.DS_Store
+*.swp
+*.swo
+
+# DeerFlow 缓存
+.deer-flow/
+
+# 临时文件
+.tmp/
+
+# IDE
+.idea/
+.vscode/settings.json
+*.swp
+*.swo
+
+# 编译输出
+dist/
+build/
+*.egg-info/

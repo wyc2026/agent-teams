@@ -1,0 +1,20 @@
+{
+  "name": "cc-feishu-bridge",
+  "version": "0.1.32",
+  "displayName": "飞书桥接 (Feishu Bridge)",
+  "description": "将飞书/Lark 消息桥接到本地 Claude Code CLI，在聊天中直接调用 Claude。",
+  "type": "cli-tool",
+  "icon": "💬",
+  "status": "external",
+  "entry": "lark-channel-bridge",
+  "installHint": "npm install -g lark-channel-bridge",
+  "commands": {
+    "run": "lark-channel-bridge run",
+    "start": "lark-channel-bridge start",
+    "stop": "lark-channel-bridge stop",
+    "status": "lark-channel-bridge status",
+    "ps": "lark-channel-bridge ps"
+  },
+  "docs": "./docs/cc-feishu-bridge-集成文档.md",
+  "source": "https://github.com/anthropics/claude-code/issues"
+}

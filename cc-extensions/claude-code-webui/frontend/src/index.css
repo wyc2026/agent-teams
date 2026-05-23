@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@variant dark (.dark &);
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Light scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 0;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #424242;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #4f4f4f;
+}

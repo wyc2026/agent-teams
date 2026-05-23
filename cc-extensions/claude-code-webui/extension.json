@@ -1,0 +1,18 @@
+{
+  "name": "claude-code-webui",
+  "version": "1.0.0",
+  "displayName": "Claude Code Web UI",
+  "description": "浏览器中的 Claude Code 对话界面，支持流式输出、工具调用、会话历史和权限审批。支持飞书、微信、钉钉等多种聊天平台接入。",
+  "type": "webapp",
+  "icon": "🌐",
+  "status": "external",
+  "entry": "frontend",
+  "source": "https://github.com/sugyan/awesome-claude-code-webui",
+  "docs": "./README.md",
+  "commands": {
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && python app.py"
+  },
+  "tags": ["webui", "frontend", "chat"]
+}
